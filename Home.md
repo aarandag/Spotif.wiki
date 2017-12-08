@@ -1,6 +1,7 @@
 Welcome to the Spotif wiki!
 
-##UDP Planning Here there is the planning of the proyect following the Unified Developing Process.
+## UDP Planning Here there is the planning of the proyect following the Unified Developing Process.
+
 [UDP Planning](https://drive.google.com/open?id=1xZmhiFzbMQwRlZRbWsKCfdMDMszOup24)
 
 ##Software Processes Specification
