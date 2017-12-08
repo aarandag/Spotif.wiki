@@ -1,6 +1,7 @@
 Welcome to the Spotif wiki!
 
-## UDP Planning Here there is the planning of the proyect following the Unified Developing Process.
+###  UDP Planning 
+Here there is the planning of the proyect following the Unified Developing Process.
 
 [UDP Planning](https://drive.google.com/open?id=1xZmhiFzbMQwRlZRbWsKCfdMDMszOup24)
 
@@ -11,12 +12,12 @@ Welcome to the Spotif wiki!
 [Life Cycle](https://drive.google.com/open?id=1E38nYSGwTzbGvZabFDTkDQHCn_-8qoWH)
 [Software Requirements Analysis Process](https://drive.google.com/open?id=1QJ9IykxYTkiHn-CV3ivUHrh5Qtjr9xR-)
 
-# Project description
+###  Project description
 
 [Project Description Document](https://drive.google.com/open?id=1aNJ4OBGVYoZkYv8fGq7ThCmqcAoX3V36)
 [Funtional Requiremets and Use Cases](https://drive.google.com/open?id=1RXVU09n0mfRHM73Jwp1rChlVpHP0uT1d)
 
-##Requirement capture Analysis and Design for each iteration
+### Requirement capture Analysis and Design for each iteration
 
 * [Iteration 1](https://drive.google.com/open?id=1TgDCUoi61Fa28XlR-2ATPB3o_7WIwVkf)
 * [Iteration 2](https://drive.google.com/open?id=1YoN7tEiqGv6bGET5RZYhKUiLvZCa8gKw) 
@@ -29,19 +30,20 @@ Welcome to the Spotif wiki!
 * [Iteration 9](https://drive.google.com/open?id=1FG8uqix_UJZd2vOD7ALLcT7nci_Q20wD)
 * [Iteration 10](https://drive.google.com/open?id=18-B_fAQk7HP1Nlal0kbqwcoNAswlPH56) 
 
-##Configuration Management
+### Configuration Management
 
 [Configuration Management Plan](https://drive.google.com/open?id=17fZkZ55LwIZaAxGu4PjpUz1bE4LYfXUR)
 
-##Quality Model
+### Quality Model
 
 [Quality Characteristics](https://drive.google.com/open?id=1v2K48uMH11rBwP7kASCEYUCrmSqSIrSS)
 
-##Assumptions
+### Assumptions
 
 [Assumptions Document](https://drive.google.com/open?id=1wbjBKRnm5rg_lD9OWf-WsHvbswBaWIzC)
 
-##Minutes 
+### Minutes 
+
 Here you can find all the meeting minutes of the company:
 
 * [Minutes 03-Oct-2017](https://drive.google.com/open?id=1IwMNmXTcMkcMUp8uEvqacWpw0rM-umlqZj_EB43IEbo)
