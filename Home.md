@@ -46,6 +46,14 @@ Here there is the planning of the proyect following the Unified Developing Proce
 
 [Assumptions Document](https://drive.google.com/open?id=1wbjBKRnm5rg_lD9OWf-WsHvbswBaWIzC)
 
+### Testing
+
+[Testing Report](https://drive.google.com/open?id=1mWAk4zIvDaWTtuw55aDLYhW0qiiyMmeb)
+
+### Maintenance
+
+[Maintenance Report](https://drive.google.com/open?id=1F68c2mCi9gCBJgaB5oqwV_2cd4Pv686p)
+
 ### Minutes 
 
 Here you can find all the meeting minutes of the company:
